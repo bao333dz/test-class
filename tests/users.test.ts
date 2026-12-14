@@ -60,6 +60,7 @@ describe('find the user by mail', () => {
       name: "Bao",
       email: "bao@gmail.com"
     });
+    
     const foundMail = findUserByEmail([user1], "bao@gmail.com");
 
    expect(foundMail).toEqual(user1);
